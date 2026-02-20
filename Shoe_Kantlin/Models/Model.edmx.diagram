@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="fc2a7739e511455ca0d9133c785dc83c" Name="Diagram1">
+        <EntityTypeShape EntityType="Shoe_StoreModel.Adress" Width="1.5" PointX="8" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Authorization" Width="1.5" PointX="0.75" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Category" Width="1.5" PointX="0.75" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Index" Width="1.5" PointX="5.75" PointY="6" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Manufacturer" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Order_Status" Width="1.5" PointX="0.75" PointY="21.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Order_Structure" Width="1.5" PointX="5.25" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Orders" Width="1.5" PointX="3" PointY="13.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Product_Name" Width="1.5" PointX="0.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Provider" Width="1.5" PointX="0.75" PointY="10.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Role" Width="1.5" PointX="1.5" PointY="18.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.sysdiagrams" Width="1.5" PointX="2.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Shoe_StoreModel.Tovar" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="Shoe_StoreModel.FK_Adress_Index" ManuallyRouted="false" />
+        <AssociationConnector Association="Shoe_StoreModel.FK_Authorization_Role" ManuallyRouted="false" />
+        <AssociationConnector Association="Shoe_StoreModel.FK_Orders_Authorization" ManuallyRouted="false" />
+        <AssociationConnector Association="Shoe_StoreModel.FK_Tovar_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="Shoe_StoreModel.FK_Tovar_Manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="Shoe_StoreModel.FK_Orders_Order_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="Shoe_StoreModel.FK_Order_Structure_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="Shoe_StoreModel.FK_Order_Structure_Tovar" ManuallyRouted="false" />
+        <AssociationConnector Association="Shoe_StoreModel.FK_Tovar_Product_Name" ManuallyRouted="false" />
+        <AssociationConnector Association="Shoe_StoreModel.FK_Tovar_Provider" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
